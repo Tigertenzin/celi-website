@@ -11,6 +11,7 @@ layout: layouts/base.liquid
     pressKitNote: "The press kit (a 20 MB zip) has …"
     changelog:   /projects/<app>/changelog/
     privacy:     /projects/<app>/privacy/
+    support:     /projects/<app>/support/
 
   and the page itself is Markdown: a first paragraph, which shows as the lede, then sections
   made with {% raw %}{% showcase %}{% endraw %}, {% raw %}{% features %}{% endraw %} and
@@ -24,5 +25,5 @@ layout: layouts/base.liquid
 {% if pressKit %}<a class="button" href="{{ pressKit }}" download>Press Kit</a>{% endif %}
 {% if changelog %}<a class="button" href="{{ changelog }}">Changelog</a>{% endif %}
 </div>{% endif %}
-{% if pressKitNote or privacy %}<p class="project-small-print">{{ pressKitNote }}{% if privacy %} <a href="{{ privacy }}">Privacy Policy</a>{% endif %}</p>{% endif %}
+{% if pressKitNote or privacy or support %}<p class="project-small-print">{{ pressKitNote }}{% if support %} <a href="{{ support }}">Support</a>{% endif %}{% if privacy %} <a href="{{ privacy }}">Privacy Policy</a>{% endif %}</p>{% endif %}
 </div>
