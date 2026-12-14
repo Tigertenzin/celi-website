@@ -160,6 +160,11 @@ main p img {
   border-radius: 8px;
 }
 
+/* Desktop screenshots (add class="wide") use the full column instead. */
+main p img.wide {
+  max-width: 100%;
+}
+
 .image-row {
   display: flex;
   gap: 0.75rem;
