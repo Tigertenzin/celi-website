@@ -32,13 +32,7 @@ tags:
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="/projects/attachments/tasks-things-view/window-dark.webp"><img src="/projects/attachments/tasks-things-view/window-light.webp" alt="Tasks Things View in the right sidebar, next to a note" class="wide"></picture>
 
-## Motivation
-
-I keep my tasks in Obsidian with the [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) plugin, which means every task is just a line in a note, right next to whatever it's about. I really like that. What I didn't like was *looking* at them. I had a few Tasks query blocks pinned in my sidebar, and they always felt cramped and messy compared to a proper to-do app like Things 3 or Todoist.
-
-I tried Task Genius, which does a lot, but it had far more features than I wanted, and I didn't want to move my tasks into some other format. So I made this: a sidebar that looks and feels like Things, but doesn't keep any tasks of its own. Everything comes from Tasks, so my tasks stay ordinary lines in my notes, and Tasks still handles recurring tasks, done dates and statuses.
-
-Later I added my Apple Reminders and calendar events on my Macs, so everything I need to do (or be at) for the day is in one place. Reminders stays the only copy of my reminders though, so there's nothing to sync and nothing to conflict.
+<!-- Motivation goes here (## Motivation, before Screenshots). -->
 
 ## Screenshots
 
