@@ -42,6 +42,12 @@ The original Primary on the left, Primary-new on the right, both on Obsidian 1.1
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="/projects/attachments/primary-new/callouts-dark.webp"><img src="/projects/attachments/primary-new/callouts-light.webp" alt="Three callouts in Primary and Primary-new. Primary's callout icons are the text colour; Primary-new's are green, orange and blue." class="wide"></picture>
 
+## Palettes
+
+Every palette, light on top and dark below, on the same made-up note.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="/projects/attachments/primary-new/palettes-dark.webp"><img src="/projects/attachments/primary-new/palettes-light.webp" alt="The same note in each of Primary-new's seven palettes, side by side: Primary Classic, Everforest, Rosé Pine, Flexoki, iOS, Kanagawa · Sakura and Kanagawa · Crystal, each in light mode above and dark mode below." class="bleed"></picture>
+
 ## Fixes
 
 - **Mobile toolbar.** It scrolls again, and on iPad it's no longer drawn as a double box.
