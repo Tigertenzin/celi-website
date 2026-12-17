@@ -949,3 +949,20 @@ h2:has(+ .post-list--bare) {
   border-radius: 22%;
   object-fit: contain;
 }
+
+/* Question-and-answer lists: each question on its own line, its answer below. */
+.faq h3 {
+  margin: 1.6rem 0 0.3rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--border);
+}
+
+.faq h3:first-child {
+  margin-top: 0.8rem;
+  padding-top: 0;
+  border-top: none;
+}
+
+.faq p {
+  margin: 0 0 0.6rem;
+}
