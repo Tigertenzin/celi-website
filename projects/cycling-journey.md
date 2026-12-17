@@ -6,6 +6,9 @@ date: 2026-12-10
 status: in-development
 statusNote: "In beta (TestFlight) — not yet released."
 icon: /projects/attachments/cyclingJourney-appIcon.png
+banner: /projects/attachments/cycling-journey/banner.webp
+bannerShare: /projects/attachments/cycling-journey/banner-share.jpg
+bannerAlt: "The Cycling Journey app icon beside its name, on a map of city streets with a ride's route winding through it."
 subtitle: "Your rides from Apple Health, turned into goals, progress and insights. For iPhone."
 deviceScreenshots:
   - name: iPhone
